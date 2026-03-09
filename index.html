@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donut Delight - Premium Artisan Donuts</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🍩 Donut Delight</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="order-btn">Order Now</button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Freshly Baked <span class="highlight">Happiness</span></h1>
+            <p class="hero-subtitle">Handcrafted donuts made with love, delivered to your doorstep</p>
+            <button class="cta-btn">Explore Menu</button>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-donut donut-1">🍩</div>
+            <div class="floating-donut donut-2">🍩</div>
+            <div class="floating-donut donut-3">🍩</div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <h2 class="section-title">Our Signature Donuts</h2>
+        <div class="menu-grid">
+            <div class="donut-card" data-flavor="chocolate">
+                <div class="card-image">🍫</div>
+                <h3 class="card-title">Chocolate Dream</h3>
+                <p class="card-description">Rich Belgian chocolate with sprinkles</p>
+                <div class="card-footer">
+                    <span class="price">199</span>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="donut-card" data-flavor="strawberry">
+                <div class="card-image">🍓</div>
+                <h3 class="card-title">Strawberry Bliss</h3>
+                <p class="card-description">Fresh strawberry glaze perfection</p>
+                <div class="card-footer">
+                    <span class="price">299</span>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="donut-card" data-flavor="vanilla">
+                <div class="card-image">🍦</div>
+                <h3 class="card-title">Vanilla Classic</h3>
+                <p class="card-description">Timeless vanilla bean goodness</p>
+                <div class="card-footer">
+                    <span class="price">200</span>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="donut-card" data-flavor="caramel">
+                <div class="card-image">🍮</div>
+                <h3 class="card-title">Caramel Crunch</h3>
+                <p class="card-description">Salted caramel with crunchy toppings</p>
+                <div class="card-footer">
+                    <span class="price">400</span>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="donut-card" data-flavor="matcha">
+                <div class="card-image">🍵</div>
+                <h3 class="card-title">Matcha Magic</h3>
+                <p class="card-description">Premium Japanese matcha glaze</p>
+                <div class="card-footer">
+                    <span class="price">400</span>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="donut-card" data-flavor="rainbow">
+                <div class="card-image">🌈</div>
+                <h3 class="card-title">Rainbow Delight</h3>
+                <p class="card-description">Colorful sprinkles and joy</p>
+                <div class="card-footer">
+                    <span class="price">100</span>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-content">
+            <h2 class="section-title">Why Choose Us?</h2>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">✨</div>
+                    <h3>Fresh Daily</h3>
+                    <p>Baked fresh every morning with premium ingredients</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Artisan Crafted</h3>
+                    <p>Each donut is a work of art made by expert bakers</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Get your donuts delivered warm within 30 minutes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 Donut Delight. Made with ❤️ and sugar.</p>
+    </footer>
+
+    <div class="cart-notification" id="cartNotification">
+        <span>✓ Added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
